@@ -1,0 +1,135 @@
+/* REDES SOCIALES */
+.redes {
+    display: flex;
+    gap: 15px;
+}
+
+.icono-red {
+    width: 40px; 
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icono-red:hover {
+    transform: scale(1.1);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* mantiene el logo a la izquierda */
+    padding: 10px;
+    background: #2dc754; /* tu color verde */
+}
+
+.logo {
+    width: 220px;
+}
+
+.titles {
+    text-align: center;
+    flex: 1; /* ocupa el espacio del medio */
+}
+
+.titles h1 {
+    margin: 0;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.titles h2 {
+    margin: 0;
+    font-size: 46px;
+    font-weight: bold;
+}
+.menu{
+  background-color: #6c7a68;
+  display: flex;
+  font-display: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+}
+
+.menu a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover{
+  color: #FFD700;
+}
+
+.galeria{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.galeria img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.img-grande{
+  grid-column: span 1;
+  height: 300px;
+}
+
+.ubicacion {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    font-size: 1px;
+    font-weight: bold;
+}
+
+.icono-ubicacion {
+    width: 1px; /* tamaño del ícono */
+}
+
+.bienvenida{
+  text-align: center;
+  font-size: 1.3rem;
+  padding: 30px;
+  background: rgb(250, 233, 0);
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* MENÚ */
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+.menu a:hover {
+  background-color: #1c6ea4;
+}
+
+/* EFECTO AL HACER CLIC */
+.menu a:active {
+  background-color: #0b3c5d;
+}
+
+
